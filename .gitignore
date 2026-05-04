@@ -1,0 +1,31 @@
+# Delphi — arquivos temporários e de IDE
+*.dcu
+*.dpu
+*.exe
+*.dll
+*.bpl
+*.bpi
+*.dcp
+*.so
+*.apk
+*.dex
+*.jar
+*.res
+*.rsm
+*.map
+*.drc
+*.identcache
+*.local
+*.stat
+*.tvsconfig
+*.delphilsp.json
+__history/
+__recovery/
+
+# Saída de compilação
+bin/
+dcu/
+
+# IDE e ferramentas
+.vscode/
+.claude/
